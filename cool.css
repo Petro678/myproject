@@ -1,0 +1,115 @@
+/* ========================================================= */
+/* ЗАГАЛЬНІ СТИЛІ ТА ОБГОРТКА */
+/* ========================================================= */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+/* Обгортка для центрування контенту та надання єдиного фону */
+.page-wrapper {
+    width: 90%; 
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: #2e2e2e; /* Основний темно-сірий фон для всіх блоків */
+    color: white; /* Білий текст для кращої читабельності */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+/* Контейнер для вмісту, де будуть плаваючі елементи (article/aside) */
+.content-container {
+    /* Важливо: очищаємо плаваючі елементи (clearfix) */
+    overflow: hidden; 
+    padding: 10px; /* Невеликий відступ навколо головного вмісту */
+    background-color: #2e2e2e;
+}
+
+/* ========================================================= */
+/* СТРУКТУРНІ ЕЛЕМЕНТИ (ОДНОКОЛОНКОВІ) */
+/* ========================================================= */
+
+/* HEADER (Шапка) */
+header {
+    background-color: #333333;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 2px solid #555;
+    /* Завдання 3: Рамки та Відступи */
+    padding: 20px; 
+    margin-bottom: 5px; /* Невеликий відступ від наступного блоку */
+}
+
+/* NAV (Навігація) */
+nav {
+    background-color: #333333;
+    padding: 15px 20px;
+    text-align: center;
+    border-bottom: 2px solid #555;
+    /* Завдання 3: Рамки та Відступи */
+    padding: 15px;
+    margin-bottom: 5px; /* Невеликий відступ від наступного блоку */
+}
+
+nav a {
+    color: #f7b731;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+/* FOOTER (Підвал) */
+footer {
+    /* Завдання 2: Позиціонування - Очищення float */
+    clear: both; 
+    background-color: #333333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-top: 2px solid #555;
+    margin-top: 5px; 
+}
+
+
+/* ========================================================= */
+/* ДВОКОЛОНКОВИЙ МАКЕТ (Позиціонування float) */
+/* ========================================================= */
+
+/* ARTICLE (Ліва колонка) */
+article {
+    /* Завдання 2: Позиціонування - Обтікання */
+    float: left; 
+    width: 65%; /* Ширина лівої колонки */
+    background-color: #3d3d3d; /* Колір для візуального розділення */
+    /* Завдання 3: Рамки та Відступи */
+    border: 1px solid #555;
+    padding: 10px; /* Внутрішній відступ */
+    margin-right: 1%; /* Відступ від правої колонки */
+    box-sizing: border-box; /* Важливо для включення padding у ширину */
+    min-height: 400px; /* Щоб візуально показати блок */
+}
+
+/* ASIDE (Права колонка - Сайдбар) */
+aside {
+    /* Завдання 2: Позиціонування - Обтікання */
+    float: right;
+    width: 34%; /* Ширина правої колонки (65% + 1% + 34% = 100%) */
+    background-color: #3d3d3d; /* Колір для візуального розділення */
+    /* Завдання 3: Рамки та Відступи */
+    border: 1px solid #555;
+    padding: 10px; /* Внутрішній відступ */
+    box-sizing: border-box;
+    min-height: 400px; /* Щоб візуально показати блок */
+}
+
+/* SECTION (Внутрішній блок в article) */
+section {
+    background-color: #1a1a1a; /* Темніший колір для внутрішнього блоку */
+    margin-top: 15px;
+    /* Завдання 3: Рамки та Відступи */
+    padding: 20px;
+    border: 1px solid #555;
+    min-height: 250px;
+}
